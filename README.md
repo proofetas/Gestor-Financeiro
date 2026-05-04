@@ -39,7 +39,7 @@ Sistema de gestão financeira pessoal desenvolvido em PHP.
 
 ## 📹 Vídeo explicativo
 
-[COLE O LINK DO VÍDEO AQUI]
+[(https://drive.google.com/file/d/1rvNa9x-NnT8j0Axi8YR2sepWmA-2pj3H/view?usp=sharing)]
 
 ---
 
